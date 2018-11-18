@@ -8,3 +8,4 @@ Future Rating System:
 future reference:
 * https://www.heroku.com/
 * https://education.github.com/pack
+* https://developers.google.com/search/docs/data-types/review
