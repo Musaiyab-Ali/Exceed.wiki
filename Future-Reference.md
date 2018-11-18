@@ -1,2 +1,2 @@
 Rating System: 
-![](https://photos.app.goo.gl/EdfETT4NQYz5LbWL8)
+![](https://lh3.googleusercontent.com/eWwxhqsOe5rOhx9oKS7HyWO2kuhNsLhX6VKmF0vLuWiJxQD-F7AHmmX415rUN6SKOAr_82JApfcSAvmQwxf0dsUO6HyQqae4MdGH8dWFeW8m7x-XoH9ZQmlZPmgOjlOmX9N0ovmKCQ=w2400)
