@@ -3,7 +3,8 @@ Welcome to the Exceed wiki!
 Goal:
 Create a web application that allows people to rate each other.
 Future Rating System:
-![](https://lh3.googleusercontent.com/eWwxhqsOe5rOhx9oKS7HyWO2kuhNsLhX6VKmF0vLuWiJxQD-F7AHmmX415rUN6SKOAr_82JApfcSAvmQwxf0dsUO6HyQqae4MdGH8dWFeW8m7x-XoH9ZQmlZPmgOjlOmX9N0ovmKCQ=w2400)
+
+![](https://lh3.googleusercontent.com/A2owrNLNrpuohSdL9nqq44_q2fzHsc9Gb7hti-6MwrIfZ-aRdWyfmmPFXfshFY_z--F4q4Q9Im7Ly3ojQsxWpQItImkr9SfqtG65_xgvz_aTNM8KLDUYkDkX3AcKgR8pAjODrozv5Q=w2400)
 
 IOS Development + Android Development
 
